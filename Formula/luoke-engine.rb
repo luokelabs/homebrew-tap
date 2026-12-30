@@ -1,9 +1,9 @@
 class LuokeEngine < Formula
   desc "On-device inference engine on MLX with an OpenAI-compatible server"
   homepage "https://github.com/luokelabs/luoke-engine"
-  url "https://github.com/luokelabs/luoke-engine/releases/download/v0.1.10/luoke-engine-0.1.10-macos-arm64.tar.gz"
-  version "0.1.10"
-  sha256 "4bb18d98c4014d07d0a0b27e606cc946bc1022675940f2eacf0fd6302dc2fe23"
+  url "https://github.com/luokelabs/luoke-engine/releases/download/v0.1.11/luoke-engine-0.1.11-macos-arm64.tar.gz"
+  version "0.1.11"
+  sha256 "f59ec6c9caf5af6082c6199cf32c059e78688775fdff5d7715ab55b6ce7c89ef"
   license "Apache-2.0"
 
   depends_on arch: :arm64
