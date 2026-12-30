@@ -19,11 +19,13 @@ sed -i.bak -E \
   -e "s|^  url \".*\"$|  url \"${url}\"|" \
   -e "s|^  sha256 \".*\"$|  sha256 \"${sha}\"|" "${formula}"
 rm -f "${formula}.bak"
-if ! grep -q "^  url \"${url}\"$" "${formula}" || ! grep -q "^  sha256 \"${sha}\"$" "${formula}"; then
+if ! grep -q "^  url \"${url}\"$" "${formula}" || ! grep -q "^  sha256 \"${sha}\"$" "${formula}"
+then
   echo "the formula did not take the new values" >&2
   exit 1
 fi
-if git diff --quiet -- "${formula}"; then
+if git diff --quiet -- "${formula}"
+then
   echo "already at ${ver} (${sha})"
 else
   echo "updated to ${ver} (${sha})"
